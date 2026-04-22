@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contato — Ana Emanuela</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-fill" id="cursorFill"></div>
+
+<nav id="navbar">
+  <a href="index.html" class="nav-logo"><div class="nav-logo-dot"></div>Ana Emanuela</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="sobre.html">Sobre Mim</a></li>
+    <li><a href="projetos.html">Projetos</a></li>
+    <li><a href="contato.html" class="nav-cta active">Contato</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+</nav>
+
+<section class="page-hero">
+  <div class="container page-hero-content">
+    <span class="tag-pill">Vamos conversar</span>
+    <h1>Entre em <em>Contato</em></h1>
+    <p class="page-hero-desc">Tem um projeto em mente? Uma dúvida? Quer trocar uma ideia? Estou aqui.</p>
+  </div>
+</section>
+
+<section class="contact-sec">
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- INFO COLUMN -->
+      <div class="contact-info-col">
+        <span class="tag-pill">Formas de contato</span>
+        <h2>Fale <em>comigo</em></h2>
+        <p>Respondo rapidamente! Seja para um projeto, uma parceria ou para tirar uma dúvida sobre pets, pode me chamar em qualquer canal abaixo.</p>
+
+        <div class="contact-cards">
+
+          <a href="/cdn-cgi/l/email-protection#8cede2ede9e1ede2f9e9e0ede9ccebe1ede5e0a2efe3e1" class="cc">
+            <div class="cc-icon cc-email">✉</div>
+            <div class="cc-body">
+              <span class="cc-label">E-mail</span>
+              <span class="cc-value"><span class="__cf_email__" data-cfemail="c9a8a7a8aca4a8a7bcaca5a8ac89aea4a8a0a5e7aaa6a4">anaemanuelae@gmail.com</span></span>
+            </div>
+            <span class="cc-arrow">↗</span>
+          </a>
+
+          
+
+          <a href="https://www.linkedin.com/in/ana-emanuela-5093593b7/" target="_blank" class="cc">
+            <div class="cc-icon cc-linkedin">in</div>
+            <div class="cc-body">
+              <span class="cc-label">LinkedIn</span>
+              <span class="cc-value">/in/ana-emanuela</span>
+            </div>
+            <span class="cc-arrow">↗</span>
+          </a>
+
+          <a href="https://github.com/manuverse12" target="_blank" class="cc">
+            <div class="cc-icon cc-github">⌥</div>
+            <div class="cc-body">
+              <span class="cc-label">GitHub</span>
+              <span class="cc-value">manuverse12</span>
+            </div>
+            <span class="cc-arrow">↗</span>
+          </a>
+
+          <a href="https://instagram.com/luv.mnuela_" target="_blank" class="cc">
+            <div class="cc-icon cc-instagram">◎</div>
+            <div class="cc-body">
+              <span class="cc-label">Instagram</span>
+              <span class="cc-value">@luv.mnuela_</span>
+            </div>
+            <span class="cc-arrow">↗</span>
+          </a>
+
+        </div>
+      </div>
+
+      <!-- FORM COLUMN -->
+      <div class="contact-form-col">
+        <span class="tag-pill">Formulário</span>
+        <h2>Envie uma <em>mensagem</em></h2>
+        <form class="form" id="contactForm">
+          <div class="form-row">
+            <div class="fg">
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required/>
+            </div>
+            <div class="fg">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" placeholder="seu@email.com" required/>
+            </div>
+          </div>
+          <div class="fg">
+            <label for="assunto">Assunto</label>
+            <input type="text" id="assunto" name="assunto" placeholder="Sobre o que é?" required/>
+          </div>
+          <div class="fg">
+            <label for="msg">Mensagem</label>
+            <textarea id="msg" name="msg" rows="5" placeholder="Conta mais sobre seu projeto ou dúvida..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" id="submitBtn" style="width:100%;justify-content:center;">
+            Enviar Mensagem
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+          <div class="form-success" id="formSuccess" style="display:none;align-items:center;gap:10px;">
+            ✅ Mensagem enviada! Te responderei em breve, promessa de vet. 🐾
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-logo">AE<span>.</span><small>&copy; <span class="footer-year">2025</span> Ana Emanuela</small></div>
+      <nav class="footer-nav-center">
+        <a href="index.html">Home</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="projetos.html">Projetos</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+      <div class="footer-social-right">
+        <a href="https://www.linkedin.com/in/ana-emanuela-5093593b7/" target="_blank">in</a>
+        <a href="https://github.com/manuverse12" target="_blank">gh</a>
+        <a href="https://instagram.com/luv.mnuela_" target="_blank">ig</a>
+        <a href="https://wa.me/5511962983794" target="_blank">wa</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Feito com ❤️ por Ana Emanuela — HTML · CSS

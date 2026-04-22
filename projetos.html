@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Projetos — Ana Emanuela</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-fill" id="cursorFill"></div>
+
+<nav id="navbar">
+  <a href="index.html" class="nav-logo"><div class="nav-logo-dot"></div>Ana Emanuela</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="sobre.html">Sobre Mim</a></li>
+    <li><a href="projetos.html" class="active">Projetos</a></li>
+    <li><a href="contato.html" class="nav-cta">Contato</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+</nav>
+
+<section class="page-hero">
+  <div class="container page-hero-content">
+    <span class="tag-pill">Portfólio</span>
+    <h1>Meus <em>Projetos</em></h1>
+    <p class="page-hero-desc">Sites e aplicações criados com HTML, CSS e JavaScript — cada um com uma história.</p>
+  </div>
+</section>
+
+<section class="filter-sec">
+  <div class="container">
+    <div class="filter-bar">
+      <button class="fbtn active" data-filter="all">Todos</button>
+      <button class="fbtn" data-filter="web">Web Design</button>
+      <button class="fbtn" data-filter="vet">Veterinária</button>
+      <button class="fbtn" data-filter="food">Food &amp; Café</button>
+    </div>
+  </div>
+</section>
+
+<section class="projects-sec">
+  <div class="container">
+    <div class="proj-grid">
+
+      <!-- PROJETO 1 -->
+      <article class="proj-card" data-cat="food web">
+        <div class="proj-thumb">
+          <div class="thumb-placeholder thumb-coffee">
+            <!-- Substitua por: <img src="prints/cafeteria.png" alt="Site Cafeteria"> -->
+            <img src="img/Img 03.jpg" alt="Site Cafeteria">
+          </div>
+          <div class="proj-num">01</div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-cats">
+            <span class="proj-cat">Web Design</span>
+            <span class="proj-cat">Food &amp; Café</span>
+          </div>
+          <h3>Site Cafeteria</h3>
+          <p>Site institucional para cafeteria com cardápio interativo, galeria de fotos, seção de depoimentos e formulário de reservas. Design aconchegante e responsivo.</p>
+          <div class="proj-footer">
+            <a href="https://cafeterialabellecafe.onrender.com/" target="_blank" class="proj-gh-link">Veja Mais<span class="arr">↗</span></a>
+            <div class="proj-techs">
+              <span class="proj-tech">HTML</span>
+              <span class="proj-tech">CSS</span>
+              <span class="proj-tech">JS</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJETO 2 -->
+      <article class="proj-card" data-cat="vet web">
+        <div class="proj-thumb">
+          <div class="thumb-placeholder thumb-vet">
+            <!-- Substitua por: <img src="prints/clinica-vet.png" alt="Clínica Veterinária"> -->
+            <img src="img/Img 04.jpg" alt="Site Cafeteria">
+          </div>
+          <div class="proj-num">02</div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-cats">
+            <span class="proj-cat">Web Design</span>
+            <span class="proj-cat">Veterinária</span>
+          </div>
+          <h3>Veterinária/Pet Shop</h3>
+          <p>Site completo para clínica veterinária com apresentação de serviços, equipe, agendamento online e blog com dicas para tutores de pets.</p>
+          <div class="proj-footer">
+            <a href="https://manuverse12-rgb-github-io.onrender.com/" target="_blank" class="proj-gh-link">Veja Mais<span class="arr">↗</span></a>
+            <div class="proj-techs">
+              <span class="proj-tech">HTML</span>
+              <span class="proj-tech">CSS</span>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <!-- PROJETO 3 -->
+      <article class="proj-card" data-cat="vet web">
+        <div class="proj-thumb">
+          <div class="thumb-placeholder thumb-gen1">
+            <!-- Substitua por: <img src="prints/clinica2.png" alt="Site Clínica"> -->
+            <img src="img/Img 05.jpeg" alt="Site Cafeteria">
+          </div>
+          <div class="proj-num">03</div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-cats">
+            <span class="proj-cat">Web Design</span>
+            <span class="proj-cat">Clinica Médica</span>
+          </div>
+          <h3>Clinica Médica</h3>
+          <p>Site completo para clínica médica com agendamento de consultas online, apresentação de especialistas, marketplace de farmácias e serviços de emergência. Conta com seção de equipe médica, formulário de contato e design responsivo.</p>
+          <div class="proj-footer">
+            <a href="https://site-clinica-sesi-wbuv.onrender.com/" target="_blank" class="proj-gh-link">Veja Mais<span class="arr">↗</span></a>
+            <div class="proj-techs"><span class="proj-tech">HTML</span><span class="proj-tech">CSS</span></div>
+          </div>
+        </div>
+      </article>
+
+  
+
+    </div><!-- fim .proj-grid -->
+  </div><!-- fim .container -->
+</section><!-- fim .projects-sec -->
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-logo">AE<span>.</span><small>&copy; <span class="footer-year">2025</span> Ana Emanuela</small></div>
+      <nav class="footer-nav-center">
+        <a href="index.html">Home</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="projetos.html">Projetos</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+      <div class="footer-social-right">
+        <a href="https://www.linkedin.com/in/ana-emanuela-5093593b7/" target="_blank">in</a>
+        <a href="https://github.com/manuverse12" target="_blank">gh</a>
+        <a href="https://instagram.com/luv.mnuela_" target="_blank">ig</a>
+
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Feito por Ana Emanuela — HTML · CSS · JavaScript</p>
+      <p>anaemanuelae@gmail.com</p>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

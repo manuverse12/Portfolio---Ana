@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ana Emanuela — Médica Veterinária</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-fill" id="cursorFill"></div>
+
+<nav id="navbar">
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-dot"></div>
+    Ana Emanuela
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="sobre.html">Sobre Mim</a></li>
+    <li><a href="projetos.html">Projetos</a></li>
+    <li><a href="contato.html" class="nav-cta">Contato</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<section class="hero">
+  <canvas id="pawCanvas" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;"></canvas>
+
+  <div class="deco-dots" style="position:absolute;top:18%;left:48px;opacity:.3;">
+  </div>
+
+  <div class="hero-left" style="position:relative;z-index:2;">
+    <div class="hero-badge">
+      <div class="hero-badge-dot"></div>
+      Disponível para novos projetos
+    </div>
+
+    <h1 class="hero-title">
+      <span class="line">Ana</span>
+      <span class="line red">Emanuela</span>
+    </h1>
+
+    <p class="hero-tagline">
+      <span id="typewriter">Médica Veterinária</span><span style="color:var(--red);">|</span>
+    </p>
+
+    <p class="hero-desc">
+      "Apaixonada por animais e dedicada a ajudar<br/>quem não pode pedir ajuda."
+    </p>
+
+    <div class="hero-cta">
+      <a href="projetos.html" class="btn btn-primary">
+        Ver Projetos
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+      <a href="contato.html" class="btn btn-outline">Entre em Contato</a>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span class="scroll-text">Scroll</span>
+      <div class="scroll-track"><div class="scroll-thumb"></div></div>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <!-- Floating card 1 -->
+    <div class="float-card float-card-1">
+      <div class="fc-icon">🐾</div>
+      <div class="fc-label">Projetos concluídos</div>
+      <div class="fc-value">3+ Sites</div>
+    </div>
+
+    <!-- Foto principal -->
+    <div class="hero-photo-wrap">
+      <div class="hero-photo">
+        <img src="img/Img 02.jpeg" alt="Ana Emanuela" style="width:100%;height:100%;object-fit:cover;object-position:center top;">
+      </div>
+    </div>
+
+    <!-- Floating card 2 -->
+    <div class="float-card float-card-2">
+      <div class="fc-label">Hard Skills</div>
+      <div class="fc-value" style="font-size:.95rem;margin:.4rem 0;">HTML · CSS · JS</div>
+      <div class="fc-bar-wrap">
+        <div class="fc-bar filled"></div>
+        <div class="fc-bar filled"></div>
+        <div class="fc-bar filled"></div>
+        <div class="fc-bar"></div>
+        <div class="fc-bar"></div>
+      </div>
+    </div>
+
+    <!-- Floating card 3 -->
+    <div class="float-card float-card-3" style="text-align:center;">
+      <div style="font-size:1.5rem;margin-bottom:4px;">❤️</div>
+      <div class="fc-label">Amor por animais</div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee-strip">
+  <div class="marquee-track">
+    <span>Medicina Veterinária</span><span class="sep">🐾</span>
+    <span>Desenvolvimento Web</span><span class="sep">✦</span>
+    <span>HTML · CSS · JavaScript</span><span class="sep">🐾</span>
+    <span>Cuidado Animal</span><span class="sep">✦</span>
+    <span>Design Responsivo</span><span class="sep">🐾</span>
+    <span>GitHub</span><span class="sep">✦</span>
+    <span>Medicina Veterinária</span><span class="sep">🐾</span>
+    <span>Desenvolvimento Web</span><span class="sep">✦</span>
+    <span>HTML · CSS · JavaScript</span><span class="sep">🐾</span>
+    <span>Cuidado Animal</span><span class="sep">✦</span>
+    <span>Design Responsivo</span><span class="sep">🐾</span>
+    <span>GitHub</span><span class="sep">✦</span>
+  </div>
+</div>
+
+<section class="home-about">
+  <div class="container">
+    <div class="home-about-grid">
+      <div class="about-img-col">
+        <div class="about-img-frame">
+          <img src="img/Img 01.jpeg" alt="Ana Emanuela" style="width:100%;height:100%;object-fit:cover;object-position:center top;border-radius:inherit;">
+        </div>
+        <div class="about-corner-deco"></div>
+      </div>
+      <div class="about-text-col">
+        <span class="tag-pill">Quem sou eu</span>
+        <h2>Uma vet que também<br/><em>cria sites incríveis</em></h2>
+        <p>Sou Ana Emanuela, médica veterinária com um amor genuíno por todos os animais. Além da clínica, descobri minha paixão pelo desenvolvimento web e hoje crio soluções digitais para o universo pet.</p>
+        <p>Acredito que tecnologia e cuidado animal caminham juntos — e que um bom site pode fazer toda a diferença para uma clínica, um pet shop ou qualquer negócio do setor.</p>
+        <div class="about-quick-stats">
+          <div class="aq-stat">
+            <span class="aq-num counter" data-target="2" data-suffix="+">2+</span>
+            <span class="aq-label">Projetos Web</span>
+          </div>
+          <div class="aq-stat">
+            <span class="aq-num">5</span>
+            <span class="aq-label">Tecnologias</span>
+          </div>
+          <div class="aq-stat">
+            <span class="aq-num">&#8734;</span>
+            <span class="aq-label">Amor animal</span>
+          </div>
+        </div>
+        <a href="sobre.html" class="btn btn-brown">
+          Saiba mais sobre mim
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="home-projects">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag-pill">Portfólio</span>
+      <h2>Projetos em<br/><em>Destaque</em></h2>
+      <p>Sites desenvolvidos com carinho, propósito e atenção a cada detalhe.</p>
+    </div>
+    <div class="proj-preview-grid">
+      <!-- Card grande: Cafeteria -->
+      <div class="proj-preview-card">
+        <div class="ppc-img ppc-img-coffee">
+          <!-- Substitua por: <img src="prints/cafeteria.jpg" alt="Site Cafeteria"> -->
+          <img src="img/Img 03.jpg" alt="Site Cafeteria">
+        </div>
+        <div class="ppc-body">
+          <div class="ppc-tag">Web Design · Food &amp; Café</div>
+          <h3>Site Cafeteria</h3>
+          <p>Site institucional com cardápio interativo, galeria e formulário de reservas. Design aconchegante e totalmente responsivo.</p>
+          <a href="https://cafeterialabellecafe.onrender.com/" class="ppc-link">Ver projeto →</a>
+        </div>
+      </div>
+
+      <!-- Coluna direita: Clínica + Ver todos -->
+      <div class="proj-preview-side">
+        <div class="proj-preview-card">
+          <div class="ppc-img ppc-img-vet">
+            <!-- Substitua por: <img src="prints/clinica.jpg" alt="Clínica Veterinária"> -->
+            <img src="img/Img 04.jpg" alt="Clínica Veterinária">
+          </div>
+          <div class="ppc-body">
+            <div class="ppc-tag">Web Design · Veterinária</div>
+            <h3>Veterinaria/Pet Shop</h3>
+            <p>Site completo com apresentação de serviços e agendamento online.</p>
+            <a href="https://manuverse12-rgb-github-io.onrender.com/" class="ppc-link">Ver projeto →</a>
+          </div>
+        </div>
+
+        <div class="proj-preview-card see-all-card">
+          <a href="projetos.html">
+            <span>Ver todos os projetos</span>
+            <div class="arrow-circle">→</div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="home-cta">
+  <div class="container">
+    <div class="cta-box">
+      <span class="tag-pill">Vamos trabalhar juntos</span>
+      <h2>Tem um projeto<br/><em>em mente?</em></h2>
+      <p>Estou disponível para criar sites para clínicas, pet shops, cafeterias e muito mais. Bora conversar!</p>
+      <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+        <a href="contato.html" class="btn btn-primary">Falar comigo</a>
+        <a href="projetos.html" class="btn" style="background:rgba(253,246,238,.1);color:var(--cream);border:2px solid rgba(253,246,238,.2);">Ver Projetos</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-logo">Ana Manu<span>.</span><small>© <span class="footer-year">2025</span> Ana Emanuela</small></div>
+      <nav class="footer-nav-center">
+        <a href="index.html">Home</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="projetos.html">Projetos</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+      <div class="footer-social-right">
+        <a href="https://www.linkedin.com/in/ana-emanuela-5093593b7/" target="_blank">in</a>
+        <a href="https://github.com/manuverse12" target="_blank">gh</a>
+        <a href="https://instagram.com/luv.mnuela_" target="_blank">ig</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Feito por Ana Emanuela — Todos Os Direitos Reservados.</p>
+      <p>anaemanuelae@gmail.com</p>
+    </div>
+  </div>
+</footer>
+ 
+<script src="main.js"></script>
+</body>
+</html>
